@@ -1,0 +1,48 @@
+/* src/index.css */
+
+@font-face {
+  font-family: 'Lemon Milk';
+  src: url('./assets/fonts/LEMONMILK-Regular.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lemon Milk';
+  src: url('./assets/fonts/LEMONMILK-Bold.otf') format('opentype');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@import "tailwindcss";
+
+@theme {
+  --color-mango: #F97316;
+  --color-mango-dark: #EA580C;
+  --color-guanabana: #FEFCE8;
+  --color-guayaba: #16A34A;
+  --color-guayaba-light: #DCFCE7;
+  --color-maracuya: #EAB308;
+  --color-tierra: #292524;
+  --color-tierra-light: #44403C;
+
+  --font-heading: "Lemon Milk", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+/* Base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-tierra);
+  background-color: #FFFDF7;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}

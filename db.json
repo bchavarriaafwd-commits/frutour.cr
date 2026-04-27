@@ -1,0 +1,32 @@
+{
+  "tours": [
+    {
+      "id": "1",
+      "nombre": "Tour del Cacao Orgánico",
+      "descripcion": "Descubre el proceso del chocolate desde la semilla hasta la barra en nuestra finca sostenible.",
+      "precio": 45,
+      "imagen": "Aqui-iria-imagen-cacao.jpg",
+      "categoria": "Cacao",
+      "duracion": "3 horas"
+    },
+    {
+      "id": "2",
+      "nombre": "Experiencia Piña Golden",
+      "descripcion": "Recorre los campos de piña más dulces del país y aprende sobre su cultivo ecológico.",
+      "precio": 35,
+      "imagen": "Aqui-iria-imagen-pina.jpg",
+      "categoria": "Frutas Tropicales",
+      "duracion": "2 horas"
+    },
+    {
+      "id": "3",
+      "nombre": "Ruta de los Cítricos",
+      "descripcion": "Una explosión de frescura entre limoneros y naranjales con degustación incluida.",
+      "precio": 30,
+      "imagen": "Aqui-iria-imagen-citricos.jpg",
+      "categoria": "Cítricos",
+      "duracion": "2.5 horas"
+    }
+  ],
+  "reservaciones": []
+}
